@@ -2,5 +2,5 @@ streamlit
 requests
 beautifulsoup4
 gTTS
-moviepy
+moviepy==1.0.3
 Pillow
