@@ -3,7 +3,8 @@ import requests
 from bs4 import BeautifulSoup
 from gtts import gTTS
 from PIL import Image, ImageDraw
-from moviepy.editor import ImageClip, AudioFileClip
+from moviepy.video.VideoClip import ImageClip
+from moviepy.audio.AudioClip import AudioFileClip
 import tempfile
 import os
 
